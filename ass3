@@ -1,0 +1,42 @@
+//Assignment 3
+//Nick Zywotko	
+//2026-03-30
+
+# include <iostream>
+# include <string>
+# include <fstream>
+using namespace std;
+
+//Function in charge of reading and storing lines in passArray
+void readData(string fileName, int& size, string passArray[]) {
+	ifstream fileIn(fileName);
+	size = 0;
+
+	if (fileIn.is_open()) {
+		while (fileIn.good() && !fileIn.eof()) {
+			getline(fileIn, passArray[size]);
+			size++;
+		}
+		fileIn.close();
+	}
+	else {
+		cout << "Can't open file" << fileName;
+	}
+}
+//Validation function. Passes 1 password in at a time to check for required characters.
+bool isValidPassword(string password) {
+	bool upper = false;
+	bool lower = false;
+	bool digit = false;
+	bool specChar = false;
+}
+
+
+int main() {
+	string passArray[50];
+	int size;
+	
+	readData("passwords.txt", size, passArray);
+		cout << 
+	isValidPassword;
+}
